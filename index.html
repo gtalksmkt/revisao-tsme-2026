@@ -61,7 +61,7 @@ a{color:inherit;text-decoration:none}
 .top .btn{padding:11px 20px;font-size:.9rem}
 
 /* hero */
-.hero{position:relative;min-height:min(100svh,920px);display:flex;align-items:center;color:#F1F1F1;overflow:hidden;background:#1a0509}
+.hero{position:relative;padding:0!important;display:flex;align-items:center;color:#F1F1F1;overflow:hidden;background:#1a0509}
 .band{background:linear-gradient(180deg,#0b0b0c 0%,#2a0610 18%,#3a0713 50%,#2a0610 82%,#0b0b0c 100%)}
 footer{border-top:1px solid rgba(255,255,255,.08)}
 .hero .bg{position:absolute;inset:0;background:url(fundo.jpg) 62% center/cover;filter:grayscale(1) contrast(1.05) brightness(.95)}
@@ -70,30 +70,30 @@ footer{border-top:1px solid rgba(255,255,255,.08)}
   radial-gradient(ellipse 60% 60% at 50% 50%,rgba(26,10,16,.6),transparent 80%),
   linear-gradient(0deg,rgba(26,10,16,.92) 0%,transparent 50%),
   linear-gradient(180deg,rgba(26,10,16,.6) 0%,transparent 30%)}
-.hero-in{position:relative;z-index:2;text-align:center;padding:120px 0 90px;width:100%}
+.hero-in{position:relative;z-index:2;text-align:center;padding:84px 0 40px;width:100%}
 .kicker{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:800;letter-spacing:.14em;padding:9px 16px;border-radius:999px}
 .kicker .dot{width:8px;height:8px;border-radius:50%;background:#ff5a74;box-shadow:0 0 0 4px rgba(255,90,116,.25);animation:pulse 1.8s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 8px rgba(255,90,116,0)}}
-.h1{font-weight:800;letter-spacing:-.045em;line-height:.95;font-size:clamp(3.4rem,11vw,7.6rem);margin-top:22px;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.h1{font-weight:800;letter-spacing:-.045em;line-height:.95;font-size:clamp(2.8rem,8.5vw,5.4rem);margin-top:16px;text-shadow:0 6px 30px rgba(0,0,0,.35)}
 .h1 span{color:var(--accent-hi)}
-.hero-sub{font-weight:400;color:var(--soft);font-size:clamp(1rem,2.2vw,1.3rem);margin-top:16px}
-.hero-list{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:30px auto 0;max-width:760px}
-.hero-list span{display:inline-flex;align-items:center;gap:8px;font-size:.92rem;font-weight:600;padding:10px 16px;border-radius:999px}
+.hero-sub{font-weight:400;color:var(--soft);font-size:clamp(.95rem,2vw,1.15rem);margin-top:12px}
+.hero-list{display:none;flex-wrap:wrap;justify-content:center;gap:8px;margin:20px auto 0;max-width:860px}
+.hero-list span{display:inline-flex;align-items:center;gap:8px;font-size:.86rem;font-weight:600;padding:8px 14px;border-radius:999px}
 .hero-list svg{width:16px;height:16px;color:#ff8da0}
-.hero-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
-.hero-note{margin-top:14px;font-size:.85rem;color:#c9b3b9}
+.hero-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}
+.hero-note{margin-top:10px;font-size:.85rem;color:#c9b3b9}
 
 /* contador */
-.countdown{display:inline-flex;flex-direction:column;align-items:center;gap:10px;margin-top:38px;padding:18px 26px;border-radius:26px}
+.countdown{display:inline-flex;align-items:center;gap:18px;margin-top:22px;padding:10px 12px 10px 20px;border-radius:999px}
 .countdown small{font-size:.8rem;font-weight:600;color:#e5d5d9;letter-spacing:.02em}
 .countdown small b{color:#fff}
 .cd{display:flex;gap:10px}
-.cd div{min-width:66px;text-align:center}
-.cd b{display:block;font-size:2rem;font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.cd div{min-width:52px;text-align:center}
+.cd b{display:block;font-size:1.5rem;font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
 .cd span{font-size:.68rem;font-weight:700;letter-spacing:.12em;color:#c9b3b9}
 
 /* seções */
-section{padding:96px 0}
+section{padding:80px 0}
 .eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.14em;color:#ff8da0}
 .h2{font-weight:800;letter-spacing:-.035em;line-height:1.05;font-size:clamp(2rem,4.6vw,3.1rem);margin-top:10px}
 .h2 span{color:var(--accent-hi)}
@@ -211,7 +211,10 @@ footer nav a:hover{color:#fff}
   .mentor .ph{aspect-ratio:4/3}
 }
 @media (max-width:640px){
-  section{padding:70px 0}
+  section{padding:60px 0}
+  .hero-in{padding:84px 0 36px}
+  .hero-list{display:none}
+  .countdown{flex-direction:column;gap:6px;border-radius:22px;padding:12px 16px}
   .top .btn span{display:none}
   .profs{grid-template-columns:1fr 1fr}
   .profs .prof:last-child{grid-column:1/-1;max-width:calc(50% - 9px);justify-self:center}
@@ -260,7 +263,7 @@ footer nav a:hover{color:#fff}
 </section>
 
 <!-- ===== O QUE VOCÊ LEVA ===== -->
-<section id="inclui">
+<section id="inclui" style="padding-top:56px">
   <div class="wrap">
     <div class="head center up">
       <div class="eyebrow">O QUE ESTÁ INCLUSO</div>
@@ -372,7 +375,10 @@ footer nav a:hover{color:#fff}
   <div class="wrap">
     <div class="head center up"><div class="eyebrow">DÚVIDAS</div><h2 class="h2">Perguntas <span>frequentes</span></h2></div>
     <div class="faq">
-      <details class="glass up"><summary>O que é o TSME?</summary><p>É uma prova extra de Medicina de Emergência, com o mesmo conteúdo cobrado na prova TEME. A prova é no dia 19 de dezembro.</p></details>
+      <details class="glass up" open><summary>O que é o TSME?</summary><p>O <b>TSME, Título Superior em Medicina de Emergência</b>, é uma titulação outorgada pela <b>ABRAMEDE</b> (Associação Brasileira de Medicina de Emergência). Ele reconhece o emergencista que já é especialista e que se destaca pela trajetória e pela contribuição à Medicina de Emergência no Brasil. É um título interno da ABRAMEDE: não substitui nem interfere no título de especialista (AMB/ABRAMEDE) nem no RQE. O conteúdo da prova teórica é o mesmo cobrado no TEME.</p></details>
+      <details class="glass up"><summary>Quem pode fazer o TSME?</summary><p>Médicos com inscrição regular no CRM e que já tenham o <b>Título de Especialista em Medicina de Emergência</b> (ABRAMEDE/AMB). Em 2026 as inscrições vão de 14/11 a 15/12, pelo site da ABRAMEDE.</p></details>
+      <details class="glass up"><summary>Como é o concurso de 2026?</summary><p>Tudo acontece em <b>19 de dezembro de 2026, em São Paulo</b>, em três etapas:</p><p><b>1. Prova teórica:</b> 30 questões de múltipla escolha, com 4 alternativas cada, das 8h às 10h.<br><b>2. Entrevista:</b> na sede da ABRAMEDE, sobre sua atividade profissional, suas contribuições para o desenvolvimento da Medicina de Emergência e os serviços prestados à especialidade.<br><b>3. Análise curricular:</b> feita pela Comissão do TSME a partir dos documentos enviados na inscrição, com pontuação mínima exigida.</p><p>Para ser aprovado, o candidato precisa atingir a nota mínima definida no edital na soma das três etapas. Confira todos os detalhes no edital oficial, no site da ABRAMEDE.</p></details>
+      <details class="glass up"><summary>Qual a diferença entre o TSME e o TEME?</summary><p>O <b>TEME</b> é a prova do Título de Especialista em Medicina de Emergência (AMB/ABRAMEDE), que dá o RQE. O <b>TSME</b> é um título superior, interno da ABRAMEDE, para quem <b>já é especialista</b>. Por isso, ter o TEME é pré-requisito para o TSME. A prova teórica do TSME é mais curta, mas cobra o mesmo conteúdo do TEME, e é aí que a nossa revisão entra.</p></details>
       <details class="glass up"><summary>Quando começo a ter acesso?</summary><p>As aulas da revisão teórica, os flashcards e as questões ficam liberados logo após a confirmação da compra.</p></details>
       <details class="glass up"><summary>Como funcionam as mentorias?</summary><p>São quatro encontros com o Dr. Khalil Feitosa, de 14 a 17 de dezembro, um por dia, com o tema de cada encontro no cronograma acima.</p></details>
       <details class="glass up"><summary>Já sou aluno do Preparatório TEME. Preciso comprar?</summary><p>Fale com um dos nossos especialistas para ver o que já está incluso no seu acesso.</p></details>
@@ -458,6 +464,9 @@ addEventListener("scroll",()=>{
 </script>
 </body>
 </html>
+
+
+
 
 
 
