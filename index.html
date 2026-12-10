@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
@@ -234,7 +234,7 @@ footer nav a:hover{color:#fff}
 <header class="top">
   <div class="wrap">
     <img src="logo-emergency.png" alt="Emergency Talks">
-    <a class="btn btn-buy js-buy" href="#"><span>Garantir minha vaga</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn btn-buy js-buy" href="{{lp_checkout_url}}"><span>Garantir minha vaga</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </header>
 
@@ -251,7 +251,7 @@ footer nav a:hover{color:#fff}
       <span class="glass-dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Mentorias com o Dr. Khalil Feitosa</span>
     </div>
     <div class="hero-cta">
-      <a class="btn btn-buy btn-lg js-buy" href="#">Quero minha Revisão TSME<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-buy btn-lg js-buy" href="{{lp_checkout_url}}">Quero minha Revisão TSME<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="btn btn-ghost btn-lg glass-dark js-talk" href="#" target="_blank" rel="noopener">Falar com um especialista</a>
     </div>
     <p class="hero-note">6x de <b style="color:#fff">R$ 316,65</b> sem juros no cartão</p>
@@ -359,7 +359,7 @@ footer nav a:hover{color:#fff}
         <!-- Preço: R$ 1.899,90 em 6x sem juros (só a parcela aparece) -->
         <div class="val"><small style="font-size:1.1rem;font-weight:700;color:#fff;letter-spacing:0">6x de</small> R$ 316,65</div>
         <div class="alt">sem juros no cartão</div>
-        <a class="btn btn-buy btn-lg js-buy" href="#" style="background:#fff;color:var(--accent);box-shadow:0 12px 30px rgba(0,0,0,.3)">Quero minha Revisão TSME</a>
+        <a class="btn btn-buy btn-lg js-buy" href="{{lp_checkout_url}}" style="background:#fff;color:var(--accent);box-shadow:0 12px 30px rgba(0,0,0,.3)">Quero minha Revisão TSME</a>
         <div class="safe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Compra segura · acesso imediato</div>
       </div>
     </div>
@@ -396,12 +396,12 @@ footer nav a:hover{color:#fff}
 
 <div class="sticky glass" id="sticky">
   <div class="t">Revisão TSME 2026<small id="sticky-sub">6x de R$ 316,65 sem juros</small></div>
-  <a class="btn btn-buy js-buy" href="#">Comprar</a>
+  <a class="btn btn-buy js-buy" href="{{lp_checkout_url}}">Comprar</a>
 </div>
 
 <script>
 /* ===== CONFIGURAÇÃO ===== */
-const LINK_COMPRA = "#"; // TROCA: link do checkout (ex.: https://emergencytalks.com.br/?add-to-cart=ID)
+const LINK_COMPRA = "{{lp_checkout_url}}"; // TROCA: link do checkout (ex.: https://emergencytalks.com.br/?add-to-cart=ID)
 const LINK_ESPECIALISTA = "https://wa.me/5585998302705?text=" + encodeURIComponent("Olá! Tenho interesse na Revisão TSME 2026.");
 const HORA_MENTORIA = "20:00"; // TROCA: horário das mentorias (Brasília)
 const MENTORIAS = [
